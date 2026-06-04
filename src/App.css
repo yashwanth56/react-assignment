@@ -1,0 +1,128 @@
+.about {
+  max-width: 1400px;
+  margin: 120px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 80px;
+}
+
+.about-left {
+  flex: 1;
+}
+
+.about-left h2 {
+  font-size: 56px;
+  line-height: 76px;
+  margin-bottom: 20px;
+}
+
+.about-left p {
+  font-size: 20px;
+  line-height: 32px;
+  margin-bottom: 30px;
+}
+
+.about-left button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.about-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.about-right img {
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.hero h1 {
+  font-size: 100px;
+  line-height: 126px;
+  max-width: 1305px;
+  margin: 0 auto;
+}
+.hero p {
+  max-width: 800px;
+  margin: 30px auto;
+  font-size: 24px;
+  line-height: 36px;
+}
+.navbar {
+  max-width: 1400px;
+  margin: auto;
+  padding: 30px 20px;
+}
+.about-left h2 {
+  font-size: 56px;
+  line-height: 76px;
+}
+.progress {
+  max-width: 1400px;
+  margin: 120px auto;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.progress-image img {
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.progress-content h2 {
+  font-size: 56px;
+  line-height: 76px;
+  margin-bottom: 20px;
+}
+
+.progress-content p {
+  font-size: 20px;
+  line-height: 32px;
+  margin-bottom: 20px;
+}
+.services {
+  max-width: 1400px;
+  margin: 120px auto;
+}
+
+.services h2 {
+  font-size: 56px;
+  line-height: 76px;
+  margin-bottom: 60px;
+}
+
+.service-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr 80px;
+  align-items: center;
+
+  padding: 35px 0;
+  border-top: 1px solid #ddd;
+}
+
+.service-row:last-child {
+  border-bottom: 1px solid #ddd;
+}
+
+.service-row p {
+  font-size: 18px;
+}
+
+.service-row h3 {
+  font-size: 42px;
+  font-weight: 400;
+}
+
+.service-row span {
+  font-size: 30px;
+  text-align: right;
+}
